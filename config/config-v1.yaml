@@ -14,7 +14,7 @@ data:
 
 ib:
   hosts:
-    - wendy.local
+    - wendy
     - hal.local
   port: 7496
   client_id: 10
